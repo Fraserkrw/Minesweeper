@@ -38,8 +38,14 @@ public class Minesweeper {
 
         if (lose) {
             System.out.println("You lost. Nice Try!");
+            System.out.println("Full Board (9's are the mines): ");
+            revealAll(revealed);
+            drawBoard(minefield, revealed);
         } else {
             System.out.println("You won! Nice Work!");
+            System.out.println("Full Board (9's are the mines): ");
+            revealAll(revealed);
+            drawBoard(minefield, revealed);
         }
     }
 
