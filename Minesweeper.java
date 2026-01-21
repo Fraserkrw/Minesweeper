@@ -121,10 +121,10 @@ public class Minesweeper {
                 c = Integer.parseInt(column);
             }
             revealAreaDFS(r, c, minefield, revealed);
-            //revealed[r][c] = true;
+            revealed[r][c] = true;
         }
         revealAreaDFS(r, c, minefield, revealed);
-        //revealed[r][c] = true;
+        revealed[r][c] = true;
     }
 
     public static boolean lose(int[][] minefield, boolean[][] revealed) {
